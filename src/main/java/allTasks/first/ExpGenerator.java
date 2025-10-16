@@ -45,7 +45,7 @@ public class ExpGenerator {
 
     public static void main(String[] args) throws Exception {
         int n = 1000;
-        int m = 20; // ~20 інтервалів
+        int m = 20;
         long seed = 123L;
         double[] lambdas = { 0.5 };
 

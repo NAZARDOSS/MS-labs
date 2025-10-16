@@ -7,7 +7,7 @@ public final class ExpChi2 {
     private ExpChi2() {
     }
 
-    // межі інтервалів за квантілями (останній до +∞)
+
     static double[] quantileEdges(int m, double lambda) {
         double[] edges = new double[m + 1];
         edges[0] = 0.0;
@@ -19,7 +19,7 @@ public final class ExpChi2 {
         return edges;
     }
 
-    // частоти по межах [edges[i], edges[i+1))
+
     static int[] binCountsByEdges(double[] data, double[] edges) {
         int m = edges.length - 1;
         int[] counts = new int[m];

@@ -4,7 +4,6 @@ import allTasks.common.HistogramImage;
 
 public class ThirdGenerator {
 
-    // ---- параметри LCG ----
     private final long a;
     private final long c;
     private long z; // поточний стан (seed)

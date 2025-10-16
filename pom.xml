@@ -47,3 +47,12 @@
     </plugins>
   </build>
 </project>
+
+
+<!-- # скомпілювати
+javac -d target/classes src/main/java/lab2/*.java
+
+# запустити
+java -cp target/classes lab2.Single
+# або
+java -cp target/classes lab2.Tripple -->
